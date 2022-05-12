@@ -9,4 +9,4 @@ Finding a medium ground where the magnet would not over head and burn your hands
 
 While testing the weight sensor I also had problem matching library's to the proper code as there are lots of library's and code to show the basic functions of it but I kept getting different errors.  I eventually figured out a library and was able to implement it into my kids toy.
 
-The last problem I encountered was a bug where only when the power to the electromagnet was turned on the LCD display was displaying lots of random characters I believe this is from the electromagnet messing with signals however I am still unsure. It doesn't happen frequently so it is hard to determine the root cause.,
+The last problem I encountered was a bug where only when the power to the electromagnet was turned on the LCD display was displaying lots of random characters I believe this is from the electromagnet messing with signals however I am still unsure. It doesn't happen frequently so it is hard to determine the root cause.
