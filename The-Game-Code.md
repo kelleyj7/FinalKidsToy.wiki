@@ -5,5 +5,6 @@ When writing the game code I wanted to make sure I kept score of the high score 
 I also made sure to look for the load cell calibrations every game.  the cell especially in its current setup may not be 100 percent accurate so before I start each game I take the current value and add or subtract it to every value of the game as if would even out the error.  
 
 Here is the code in action:
+[YouTube Short of the Game](https://www.youtube.com/shorts/z-MUI6EbcN0)
 
 I have made a few minor changes including change the Lbs to points as I had to change the sensitivity of the load cell to be more responsive to small objects.
