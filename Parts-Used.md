@@ -5,7 +5,7 @@ Major components
 ![download](https://user-images.githubusercontent.com/86811108/168320700-c86d00aa-32c2-44b7-9778-f32110c55cde.jpg)
 3. Ferromagnetic rod                   
 ![images](https://user-images.githubusercontent.com/86811108/168322507-6de741f5-d76e-4f87-809b-dc6ec5c9e9e7.jpg)
-4. Digital Load Cell with a Hx711 board 
+4. Digital Load Cell with a Hx711 board               
 ![download](https://user-images.githubusercontent.com/86811108/168320855-1f3ee795-3c4d-4949-8dfb-33ffd5d07911.jpg)
 5. 5V DC relay                        
 ![download](https://user-images.githubusercontent.com/86811108/168320939-9754c59b-5f11-45f7-a280-2982f6ce61cb.jpg)
