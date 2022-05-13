@@ -1,0 +1,2 @@
+# Main Goal
+The goal of my final project after my project revision is to complete a weight-based game using an electromagnet I built by myself.  The game will keep being able to sense different objects going on the electromagnet and increase the score by more weight you can have on the electromagnet without it falling. 
