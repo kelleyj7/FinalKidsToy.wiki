@@ -1,0 +1,2 @@
+https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/installing-the-hx711-arduino-library-and-examples
+I used an example code from this website to understand this specific Hx711 breakout board library calls and functionality
