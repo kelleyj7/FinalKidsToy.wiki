@@ -8,3 +8,5 @@ Here is the code in action:
 [YouTube Short of the Game](https://www.youtube.com/shorts/z-MUI6EbcN0)
 
 I have made a few minor changes including changing the Lbs to points as I had to change the sensitivity of the load cell to be more responsive to small objects.  So the value given is no longer pounds but rather points for the game.  
+
+I also added a system to detect human pressure being put on the magnet. If the points go up by more than 100 in one second that means that it is not a real input as the weight was made by the user pressing down or the objects would have fallen down.
